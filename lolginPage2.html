@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        h1{
+            padding-top: 50px;
+        }
+        body{
+            background-color: rgb(205, 205, 205);
+        }
+        .wholeBlock{
+            background-color: rgb(255, 255, 255);
+            box-shadow: 15px rgb(0, 0, 0);
+            height: 800px;
+            width: 340px;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            margin: auto;
+            border-radius: 13px;
+
+        }
+        label{
+            display: flex;
+            margin: 7px;
+        }
+
+        .checkbox{
+            display: flex;
+        }
+
+        select{
+            margin-bottom:10px;
+        }
+
+        .name{
+            border: 1px dotted ;
+            background-color: rgb(219, 219, 123);
+            border-style: dashed;
+            border-radius: 5px;
+            padding-left: 4px;
+            width: 300px;
+        }
+
+        .email{
+            border: 1px solid blue;
+            background-color: rgb(111, 206, 250);
+            border-radius: 30px;
+            padding-left: 5px;
+            width: 300px;
+        }
+
+        .password{
+            border: none;
+            text-decoration: none;
+            border-bottom: 2px solid rgb(132, 0, 255);
+            width: 300px;
+        }
+
+        #bio{
+            background-color: rgb(211, 218, 227);
+            width: 300px;
+        }
+
+        .country{
+            background-color: rgb(231, 179, 82);
+            border-radius: 14px;
+            width: 300px;
+        }
+
+        .uploadResume{
+            background-color: rgb(135, 250, 135);
+            display: flex;
+        }
+
+        button{
+            margin-top: 20px;
+            background-color: rgb(0, 255, 0);
+            width: 300px;
+            border: none;
+            border-radius: 15px;
+            height: 27px;
+        }
+    </style>
+</head>
+<body>
+
+    <form class="wholeBlock">
+        <h1>Multi-Style Form</h1>
+     <label for="name">Full Name</label>
+     <input class="name" type="text" placeholder="John Doe">
+
+     <label for="email">Email</label>
+<input class="email" type="text" placeholder="john@example.com">
+
+<label for="password">Password</label>
+ <input  class="password" type="password" placeholder="Password">
+
+ <label for="bio">Bio</label>
+<textarea name="Bio" id="bio" placeholder="Tell something aboujt yourself..."></textarea>
+
+<label for="country">Country</label>
+<select class="country" name="Country" id="country">
+        <option value="Nepal" placeholder="Select Country">Nepal</option>
+        <option value="india">India</option>
+        <option value="china">China</option>
+    </select>
+
+    
+    <input class="checkbox" type="checkbox">
+    <label for="Subscribe">Subscribe to newsletter</label>
+    
+
+    <label for="gender">Gender:</label>
+    <input type="radio" value="Male" name="gender" id="Male">
+
+    <label for="Male">Male</label>
+    <input type="radio" value="Female" name="gender" id="Female">
+
+    <label for="Female">Female</label>
+
+    <label for="uploadResume">Upload Resume</label>
+    <input class="uploadResume" type="file" placeholder="No file chosen">
+
+    <button>SUBMIT</button>
+    <p>.We values your privacy</p>
+    
+    </form>
+
+</body>
+</html>
